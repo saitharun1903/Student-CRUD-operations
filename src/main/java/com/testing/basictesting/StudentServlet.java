@@ -1,6 +1,8 @@
 package com.testing.basictesting;
 
+
 import java.io.IOException;
+
 import java.io.PrintWriter;
 import java.util.ArrayList;
 
@@ -85,7 +87,7 @@ public class StudentServlet extends HttpServlet {
                 .lines()
                 .reduce("", (acc, line) -> acc + line);
 
-        // body looks like: id=1&name=sai&dept=aiml
+   
         String[] params = body.split("&");
 
         String idParam = null, name = null, dept = null;

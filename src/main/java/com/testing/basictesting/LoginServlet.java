@@ -36,7 +36,7 @@ public class LoginServlet extends HttpServlet {
         String username = request.getParameter("username");
         String password = request.getParameter("password");
 
-        if ("admin".equals(username) && "123".equals(password)) {=
+        if ("admin".equals(username) && "123".equals(password)) {
             out.println("<h2>Login Successful</h2>");
         } else {
             out.println("<h2>Login Failed</h2>");
